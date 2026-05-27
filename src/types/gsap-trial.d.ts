@@ -1,2 +1,1 @@
-declare module "gsap-trial/SplitText";
-declare module "gsap-trial/ScrollSmoother";
+// gsap-trial is no longer used since GSAP is now 100% free!
