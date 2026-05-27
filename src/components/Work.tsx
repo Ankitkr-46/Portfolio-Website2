@@ -54,9 +54,24 @@ const Work = () => {
         </h2>
         <div className="work-flex">
           {[
-            { name: "School Management System", category: "WordPress/PHP", desc: "Admission forms, notice board, and admin panel.", tools: "WordPress, Elementor, MySQL" },
-            { name: "Business Workflow Automation", category: "Automation", desc: "Automated data entry, client follow-ups, and reporting.", tools: "Make, Zapier, Google Workspace" },
-            { name: "AI Support Chatbot", category: "AI Agents", desc: "24/7 customer support, lead capture, and FAQ handling.", tools: "Claude AI, ChatGPT, Prompt Engineering" },
+            {
+              name: "Gym Chatbot — Ranchi Fitness",
+              category: "Live Project",
+              desc: "Telegram chatbot for gym owners handling membership pricing, class schedules, free trial bookings, and renewal reminders — 24/7 without staff.",
+              tools: "Telegram API, Auto-responder, Class Scheduling, Booking Systems"
+            },
+            {
+              name: "Restaurant Order & FAQ Bot",
+              category: "In Progress",
+              desc: "Automated customer support for local restaurants — menu queries, table booking, order status, and delivery info via WhatsApp.",
+              tools: "WhatsApp Business API, Menu Queries, Booking Systems, Auto-replies"
+            },
+            {
+              name: "Small Shop Lead Capture Bot",
+              category: "Planned",
+              desc: "Lead generation and product inquiry chatbot for retail shops. Captures customer details, sends auto-replies, and routes hot leads to the owner.",
+              tools: "Lead Capture, Auto-replies, Intelligent Lead Routing, Retail Automation"
+            },
           ].map((project, index) => (
             <div className="work-box" key={index}>
               <div className="work-info">
@@ -68,6 +83,9 @@ const Work = () => {
                     <p>{project.category}</p>
                   </div>
                 </div>
+                <p style={{ marginBottom: "15px", fontSize: "14px", fontStyle: "italic", lineHeight: "1.4" }}>
+                  {project.desc}
+                </p>
                 <h4>Tools and features</h4>
                 <p>{project.tools}</p>
               </div>

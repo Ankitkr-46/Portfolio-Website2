@@ -15,37 +15,37 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Founder & Lead Consultant</h4>
-                <h5>AI Automation & WP Solutions</h5>
+                <h4>Chatbot Developer</h4>
+                <h5>Ranchi</h5>
               </div>
-              <h3>2024</h3>
+              <h3>PRESENT</h3>
             </div>
             <p>
-              Helped businesses automate daily workflows and build their digital presence through WordPress.
+              Building and selling AI chatbot solutions to local businesses across Ranchi. Handling end-to-end — from prospecting and sales to setup, training, and ongoing support. Targeting gyms, restaurants, salons, and retail shops.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>AI / Workflow Automation</h4>
-                <h5>Freelance Consultant</h5>
-              </div>
-              <h3>2024</h3>
-            </div>
-            <p>
-              Built AI agents, automated data collection pipelines, and deployed 24/7 customer support chatbots for various clients.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>WordPress Developer</h4>
+                <h4>Freelance Tech & Sales Consultant</h4>
                 <h5>Independent</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>2024 — 2025</h3>
             </div>
             <p>
-              Developed full-stack school management websites and business portals giving zero-technical-knowledge clients full control.
+              Worked with small businesses on digital setup — WhatsApp Business, social media pages, and basic automation. Built early understanding of local business needs and pain points.
+            </p>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
+                <h4>Self-Taught Developer</h4>
+                <h5>Foundation</h5>
+              </div>
+              <h3>EARLIER</h3>
+            </div>
+            <p>
+              Learned chatbot development independently. Built foundational skills in automation, API integration, and business strategy through hands-on projects.
             </p>
           </div>
         </div>
